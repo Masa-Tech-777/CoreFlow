@@ -214,7 +214,7 @@ AutoHotkeyの作者・開発者の皆様をはじめ、利用している第三�
 
 **開発：** MasaTech / イタチ・Spica・Mahiru
 
-**サポート：** masatech.dev.apps@gmail.com
+**サポート：** masatech.dev.lab@gmail.com
 
 **BOOTH：** https://masatech.booth.pm/
 
