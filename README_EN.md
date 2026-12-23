@@ -888,8 +888,7 @@ Developed by:
 MasaTech / Itachi, Spica and Mahiru
 
 Support:
-masatech.dev.apps@gmail.com
-
+masatech.dev.lab@gmail.com
 BOOTH:
 https://masatech.booth.pm/
 
